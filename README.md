@@ -244,3 +244,7 @@ uv run --no-sync python scripts/bootstrap_fixtures.py     # regen fixtures + gol
 CI runs all of the above without any API key: tests replay recorded LLM
 fixtures. See `AGENTS.md` for the full workflow and rules, and
 `docs/product.md` for the product spec and roadmap.
+
+## License
+
+Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
